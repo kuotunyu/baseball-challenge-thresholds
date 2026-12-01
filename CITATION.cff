@@ -8,6 +8,7 @@ authors:
     affiliation: "Independent Researcher"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.24710632"
 date-released: "2026-12-01"
 repository-code: "https://github.com/kuotunyu/baseball-challenge-thresholds"
 references:

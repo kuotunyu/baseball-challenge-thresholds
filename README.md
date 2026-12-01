@@ -7,6 +7,8 @@ This repository holds the replication code for two papers on how baseball teams 
 | [`printable-threshold-cards/`](printable-threshold-cards/) | Kuo, T.-Y. (2026). *Printable threshold cards for rationed challenges: closed-form rules and calibration in baseball replay review.* | [10.5281/zenodo.24706692](https://doi.org/10.5281/zenodo.24706692) |
 | [`abs-inning-gradient/`](abs-inning-gradient/) | Kuo, T.-Y. (2026). *Clearer Misses or Lower Bars? Decomposing the Inning Gradient in MLB's 2026 Ball–Strike Challenges.* | [10.5281/zenodo.24706749](https://doi.org/10.5281/zenodo.24706749) |
 
+**Code DOI** (all versions): [10.5281/zenodo.24710632](https://doi.org/10.5281/zenodo.24710632).
+
 Each folder has its own README with the input files, environment, commands and the mapping from outputs to reported numbers. Both papers are under peer review. The DOIs above always resolve to the latest version of each preprint; version 1 is the one submitted for review.
 
 ## Data
