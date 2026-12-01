@@ -1,0 +1,7 @@
+# Reference environment: Python 3.10.9 on Windows 11, with the versions below (used for the paper's run).
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.10.0
+pyarrow==24.0.0
+matplotlib==3.7.0
+psutil==5.9.0

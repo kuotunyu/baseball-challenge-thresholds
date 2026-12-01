@@ -1,0 +1,25 @@
+# downloaded inputs and run outputs (never committed)
+data/
+inputs/
+output/
+work/
+venv/
+__pycache__/
+*.pyc
+*.parquet
+*.zip
+.venv/
+*.pyo
+*.pyd
+*.pkl
+*.json.gz
+*.EVA
+*.EVN
+*.ROS
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
